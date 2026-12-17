@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makerspace Inventory</title>
+  <link rel="icon" href="img/m-circle.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=National+Park:wght@400..800&family=Nunito+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/labels.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <img src="img/m-circle.png" alt="Makerspace">
+        <div>
+          <div class="eyebrow">3D Lab · 1403E</div>
+          <h1 class="app-title">Makerspace Inventory</h1>
+        </div>
+      </div>
+      <label class="who"><span class="eyebrow">You are</span> <select id="who"></select></label>
+      <div class="sync" id="sync" title=""><span class="sync-dot" id="sync-dot"></span><span id="sync-text">Loading</span></div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button data-page="receive">Receive</button>
+      <button data-page="use">Use</button>
+      <button data-page="count">Count</button>
+      <button data-page="stock">Stock</button>
+      <button data-page="order">Order list<span class="badge hidden" id="order-badge"></span></button>
+      <button data-page="labels">Labels<span class="badge hidden" id="label-badge"></span></button>
+      <button data-page="history">History</button>
+      <button data-page="settings">Settings</button>
+    </nav>
+  </header>
+  <main><div id="notice"></div><div id="main"></div></main>
+  <dialog id="dlg"></dialog>
+  <div id="print-area"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

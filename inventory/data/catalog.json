@@ -1,0 +1,643 @@
+{
+ "items": [
+  {
+   "pn": "FAC034",
+   "name": "Replacement Filament Cutter",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S",
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/replacement-filament-cutter?id=753734831938379797",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC034.jpg"
+  },
+  {
+   "pn": "FAW001",
+   "name": "Nozzle Wiper",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/nozzle-wiper-x1-p1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAW001.jpg"
+  },
+  {
+   "pn": "FAH006",
+   "name": "Silicone Sock for Hotend",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/silicone-sock-for-hotend?id=753750284741267482",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH006.jpg"
+  },
+  {
+   "pn": "FAH001-S-3",
+   "name": "Silicone Sock for Hotend",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/silicone-sock-for-hotend?id=753750284741267486",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH001-S-3.jpg"
+  },
+  {
+   "pn": "FAH001-P",
+   "name": "Bambu Complete Hotend Assembly 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-hotend-p1-series?id=40923060797576",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH001-P.jpg"
+  },
+  {
+   "pn": "FAH001-N-1",
+   "name": "Bambu Hotend 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-hotend-p1-series?id=42475178885256",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH001-N-1.jpg"
+  },
+  {
+   "pn": "FAH019",
+   "name": "Bambu Hotend 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-hotend-a1-a2?id=737888342695104542",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH019.jpg"
+  },
+  {
+   "pn": "FAH060",
+   "name": "Bambu Hotend (Left) 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-hotend-h2-p2s?id=775924445524066334",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH060.jpg"
+  },
+  {
+   "pn": "FAH060-V1",
+   "name": "Bambu Hotend (Left) 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-hotend-h2-p2s?id=775924445524066334",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH060-V1.jpg"
+  },
+  {
+   "pn": "FAH052",
+   "name": "H2C Induction Hotend (Right) 0.6mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/h2c-induction-hotend-right?id=667200883931901970",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH052.jpg"
+  },
+  {
+   "pn": "FAH050",
+   "name": "H2C Induction Hotend (Right) 0.2mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/h2c-induction-hotend-right?id=667200883931901960",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH050.jpg"
+  },
+  {
+   "pn": "FAH051",
+   "name": "H2C Induction Hotend (Right) 0.4mm",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/h2c-induction-hotend-right?id=667200883931901965",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH051.jpg"
+  },
+  {
+   "pn": "FAC196",
+   "name": "Replacement Filament Cutter",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/replacement-filament-cutter?id=753734831938379781",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC196.jpg"
+  },
+  {
+   "pn": "FAW002",
+   "name": "Heatbed Nozzle Wiper",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/heatbed-nozzle-wiper-a1-mini",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAW002.jpg"
+  },
+  {
+   "pn": "FAC224",
+   "name": "Filament Cleaning Pad of 4-in-1 PTFE Adapter II",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S",
+    "A1 Mini",
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/filament-cleaning-pad-of-4-in-1-ptfe-adapter-ii",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC224.jpg"
+  },
+  {
+   "pn": "FAE008-N",
+   "name": "Hardened Steel Extruder Gear Assembly",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series",
+   "price": 9.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE008-N.jpg"
+  },
+  {
+   "pn": "SA014",
+   "name": "Bambu 4-in-1 PTFE Adapter",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S",
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-4-in-1-ptfe-adapter?id=667312178471530496",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/SA014.jpg"
+  },
+  {
+   "pn": "FAE002",
+   "name": "Extruder Connection/Interface Board",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/extruder-interface-board-p1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE002.jpg"
+  },
+  {
+   "pn": "FAE025",
+   "name": "Dual Extruder Gears",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/dual-extruder-gears",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE025.jpg"
+  },
+  {
+   "pn": "FAC232",
+   "name": "Nozzle Cleaning Sponge",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S",
+    "A1 Mini",
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/nozzle-cleaning-sponge",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC232.jpg"
+  },
+  {
+   "pn": "FAZ006",
+   "name": "PTFE Tube Coupler/Connector",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/ptfe-tube-coupler?id=41094571131016",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAZ006.jpg"
+  },
+  {
+   "pn": "FAF002-P",
+   "name": "Cooling Fan for Hotend",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/cooling-fan-for-hotend-p1p",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAF002-P.jpg"
+  },
+  {
+   "pn": "CAB009",
+   "name": "TH Board FPC Cable",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/th-board-fpc-cable-p1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/CAB009.jpg"
+  },
+  {
+   "pn": "FAE009",
+   "name": "Toolhead Board",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/toolhead-board-a1-mini",
+   "price": 24.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE009.jpg"
+  },
+  {
+   "pn": "FAE010",
+   "name": "Filament Sensor",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/filament-sensor-a1-series",
+   "price": 4.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE010.jpg"
+  },
+  {
+   "pn": "FAE013",
+   "name": "Toolhead Block",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/toolhead-block-a1-series",
+   "price": 5.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE013.jpg"
+  },
+  {
+   "pn": "FAE015",
+   "name": "Hardened Steel Extruder Gear Assembly",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE015.jpg"
+  },
+  {
+   "pn": "FAC033",
+   "name": "XY Belt Tensioner with Pulley",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/xy-belt-tensioner-with-pulley",
+   "price": 6.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC033.jpg"
+  },
+  {
+   "pn": "FAH012-V1",
+   "name": "Hotend Heating Assembly/Heat Sink",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/hotend-heating-assembly-a1-series",
+   "price": 19.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAH012-V1.jpg"
+  },
+  {
+   "pn": "FAB001",
+   "name": "XY Belt",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/xy-belt",
+   "price": 11.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAB001.jpg"
+  },
+  {
+   "pn": "FAC100",
+   "name": "Purge Wiper",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/purge-wiper-h2-series?id=576603093228478467",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC100.jpg"
+  },
+  {
+   "pn": "FAZ003",
+   "name": "Front Housing Assembly",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/front-housing-assembly-p1p",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAZ003.jpg"
+  },
+  {
+   "pn": "FAW005",
+   "name": "Nozzle Wiping Pad",
+   "category": "Bambu spare parts",
+   "printers": [
+    "H2C"
+   ],
+   "url": "https://us.store.bambulab.com/products/nozzle-wiping-pad-h2-series?id=644052393712283650",
+   "price": null,
+   "perBox": 5,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAW005.jpg"
+  },
+  {
+   "pn": "CAB019",
+   "name": "Bambu USB-C Cable",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-usb-c-cable-a1-mini",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/CAB019.jpg"
+  },
+  {
+   "pn": "FAE016",
+   "name": "Stainless Steel Extruder Unit",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/stainless-steel-extruder-unit-p1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE016.jpg"
+  },
+  {
+   "pn": "FAF006",
+   "name": "Part Cooling Fan",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/part-cooling-fan-a1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAF006.jpg"
+  },
+  {
+   "pn": "LID002-N",
+   "name": "Bambu Micro Lidar (Dual Red Laser)",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E"
+   ],
+   "url": "https://us.store.bambulab.com/products/bambu-micro-lidar-dual-red-laser-x1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/LID002-N.jpg"
+  },
+  {
+   "pn": "FAE003-V2",
+   "name": "TH Board",
+   "category": "Bambu spare parts",
+   "printers": [
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/th-board-p1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE003-V2.jpg"
+  },
+  {
+   "pn": "FAE014-N",
+   "name": "Extruder Unit",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/extruder-unit-a1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAE014-N.jpg"
+  },
+  {
+   "pn": "FAB003",
+   "name": "X Belt",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/x-belt-a1-mini",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAB003.jpg"
+  },
+  {
+   "pn": "FAB002",
+   "name": "Z Belt",
+   "category": "Bambu spare parts",
+   "printers": [
+    "X1E",
+    "P1S"
+   ],
+   "url": "https://us.store.bambulab.com/products/z-belt",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAB002.jpg"
+  },
+  {
+   "pn": "FAB004",
+   "name": "Y Belt",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/y-belt-a1-mini",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAB004.jpg"
+  },
+  {
+   "pn": "FAF007",
+   "name": "Hotend Cooling Fan",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/hotend-cooling-fan-a1-series",
+   "price": 11.99,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAF007.jpg"
+  },
+  {
+   "pn": "FAC021-N",
+   "name": "Purge Wiper",
+   "category": "Bambu spare parts",
+   "printers": [
+    "A1 Mini"
+   ],
+   "url": "https://us.store.bambulab.com/products/purge-wiper-a1-series",
+   "price": null,
+   "perBox": 1,
+   "min": 1,
+   "labelBarcode": false,
+   "photo": "img/parts/FAC021-N.jpg"
+  }
+ ],
+ "barcodes": {
+  "6937285508645": {
+   "pn": "FAH060",
+   "perBox": 1
+  }
+ }
+}
