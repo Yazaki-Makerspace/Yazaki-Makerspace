@@ -1,0 +1,42 @@
+/* Premium Label Supply PLS289: Letter, 4 x 5 labels of 2 x 2 in, 0.25 in margins,
+   no gap between columns, 0.125 in between rows. Print at 100% / Actual Size.
+   Positions match the master Word file BambuPartsLabels_PLS289.docx. */
+@page { size: 8.5in 11in; margin: 0; }
+.sheet {
+  width: 8.5in; height: 11in; padding: 0.25in; background: #fff; overflow: hidden;
+  display: grid; grid-template-columns: repeat(4, 2in); grid-auto-rows: 2in; row-gap: 0.125in;
+  break-after: page; page-break-after: always; position: relative;
+}
+.sheet:last-child { break-after: auto; page-break-after: auto; }
+.label { position: relative; width: 2in; height: 2in; overflow: hidden; color: #000; }
+.label.blank { visibility: hidden; }
+.label .lname {
+  position: absolute; left: 0.05in; right: 0.05in; top: 0.095in; height: 0.25in;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font: 700 7pt/0.125in "Arial Rounded MT Bold", "National Park", Arial, sans-serif;
+  text-transform: uppercase; letter-spacing: 0.4pt;
+}
+.label .lphoto {
+  position: absolute; left: 0.11in; top: 0.347in; width: 1.78in; height: 1.13in;
+  object-fit: contain;
+}
+.label.with-code .lphoto { height: 0.78in; }
+.label .lcode { position: absolute; left: 0.11in; top: 1.15in; width: 1.78in; height: 0.3in; }
+.label .lpn {
+  position: absolute; left: 0.11in; top: 1.512in; line-height: 0.118in;
+  font: 700 6.5pt/0.118in "Courier New", "Courier Prime", monospace; color: #33474c;
+  text-transform: uppercase; letter-spacing: 0.3pt; white-space: nowrap;
+}
+.label .lprinters {
+  position: absolute; left: 0.11in; right: 0.4in; top: 1.63in;
+  font: 700 8.5pt/0.146in Aptos, "Nunito Sans", Calibri, sans-serif;
+  text-transform: uppercase; letter-spacing: 0.2pt; white-space: nowrap; overflow: hidden;
+}
+.label .lm { position: absolute; left: 1.64in; top: 1.64in; width: 0.25in; height: 0.25in; }
+@media print { html, body { margin: 0; background: #fff; } .no-print { display: none !important; } }
+#print-area { display: none; }
+@media print {
+  body.printing > *:not(#print-area) { display: none !important; }
+  body.printing { background: #fff !important; min-height: 0; }
+  body.printing #print-area { display: block; }
+}
