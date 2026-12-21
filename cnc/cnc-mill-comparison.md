@@ -1,0 +1,72 @@
+# Desktop CNC mill comparison
+
+Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 2026). Holiday sales are running, so re-check before ordering in January.
+
+## Requirements
+- Mill wood, soft metals (aluminum, brass) and ideally PCBs
+- Easy for first-time makers, especially the software side
+- Get people making things on it quickly
+
+## Comparison
+
+| | Makera Carvera | MaxMake HiMill D1S | ToolDance X1 | InfiMaker K1 |
+|---|---|---|---|---|
+| Can you buy it now? | Yes, add to cart | Yes, in stock (ships from California in 3-5 business days) | Kickstarter late pledge only; campaign opened Oct 15, no confirmed ship date | Kickstarter late pledge only; campaign closed Sep 26, delivery estimated Dec 2026, not yet shipped |
+| Price (Dec 21) | $5,199 Christmas sale (reg. $5,799), plus a free $149 bit set; no end date listed. Was $4,799 in Nov. | $1,039 Christmas sale (20% off $1,299), ends Dec 27; probe $99 | Late pledge from $3,499; $5,999 MSRP | Late pledge price not shown on site; early-bird bundle was $5,999 vs $9,399 MSRP (Makers101) |
+| Work area | 360 x 240 x 140 mm | 280 x 200 x 80 mm | 400 x 265 x 180 mm | 220 x 160 x 180 mm travel; 120 mm cube in 5-axis mode |
+| Spindle | 200 W, 15,000 RPM | 250 W, 13,000 RPM | 1,500 W, 24,000 RPM | 1.5 kW, 20,000 RPM |
+| Tool changes | 6-tool auto changer | Manual (tool-free quick change) | 9-tool auto changer | 6-station auto changer (5 tools + probe) |
+| Its own CAM software | Yes (Makera CAM, built-in cutting settings); Makera Studio now in public beta | Not yet (in development); uses Fusion 360, Carveco, Kiri:Moto, etc. | Claimed (ToolDance Studio, automatic CAM) | Yes (InfiStudio, AI-assisted) |
+| PCBs | Yes (auto-leveling, FR4 listed) | Yes, with optional $99 3D probe | Not listed | Not listed |
+| Laser | Built-in 2.5 W | Optional 10 W ($229) | No | No |
+| Rotary / multi-axis | Optional 4th axis | Optional 4th axis ($319) | Optional 4th and 5th axis | Built-in simultaneous 5-axis |
+| Enclosure / dust | Enclosed; built-in dust collection | Enclosed; vacuum port | Enclosed; flood coolant | Enclosed; recirculating water coolant |
+| Other | Assembled, pre-tuned, 30-day return, 1-year warranty | Assembled, calibrated, 19 kg, 30-day return (restocking fee), 1-year warranty | Built for steel and titanium | ~110 kg; built for steel and titanium |
+
+## Notes by machine
+
+**Makera Carvera**
+- Best fit for our priorities: least software learning, PCB auto-leveling built in, tool changer, dust collection and laser included.
+- Weakness: 200 W spindle is slow in aluminum. Fine for makerspace projects.
+- Makera Studio (combined CAM + controller) is now a public beta (Dec 2026). The Carvera page still lists Studio, the mobile app and AI Craft as "late this year", and the software page doesn't say Studio supports the Carvera yet. Don't buy based on it; Makera CAM works today.
+- Price went up $400 since November ($4,799 to $5,199 sale price).
+
+**MaxMake HiMill D1S**
+- Budget pick. Roughly $1,138 with the probe at the Christmas sale price (ends Dec 27). Likely $1,398 at full price in January unless another sale runs.
+- Weaknesses: no in-house CAM yet (users need Fusion 360, Carveco or Kiri:Moto), manual tool changes, only 80 mm of Z.
+
+**ToolDance X1**
+- Strong specs on paper: bigger work area, ~7x the Carvera's spindle power, 9-tool changer, promised automatic CAM.
+- Dec 21: still a live Kickstarter (late pledge from $3,499) with no confirmed ship date. Website now advertises Fusion 360 / NX / Mastercam compatibility and doesn't mention ToolDance Studio.
+- Concerns: aimed at hard metals; flood coolant is messy and adds upkeep in a shared space; PCBs not listed; crowdfunding pledge, not a pre-order.
+- The one worth watching if the software and dry machining work out.
+
+**InfiMaker K1**
+- Dec 21: campaign closed Sep 26 (847 backers); delivery estimated Dec 2026; no reports of backer units shipping yet. Makers101 lists MSRP as $9,399, much higher than our November note.
+- True 5-axis is overkill and harder to teach (fixturing, collisions, tool reach).
+- Small parts in 5-axis mode, water coolant upkeep, very heavy, PCBs not listed.
+
+## Current recommendation
+- **First choice: Makera Carvera.**
+- **Budget option: HiMill D1S plus its 3D probe.** Plan to teach a simple CAM workflow (Carveco or Fusion 360 2D toolpaths).
+- **Even with no deadline:** the Carvera is still likely the best fit. Kickstarter machines will be at retail price after the campaigns (X1 MSRP $5,999), are built for hard metals, and have no owner track record yet. Kickstarter pledges are also often hard to pay with organization funds.
+
+## Open questions to recheck
+- [ ] Have the X1 and K1 shipped to backers? (Dec 21: neither has, as far as public sources show.)
+- [ ] Is ToolDance Studio's automatic CAM truly usable by someone with no CAM experience?
+- [ ] Can the X1 cut wood and aluminum dry, without flood coolant?
+- [ ] Can the X1 or K1 do PCBs at all?
+- [ ] Real-world reliability and support responsiveness for the X1 and K1.
+- [x] Has Makera released its newer software, or refreshed the Carvera? (Dec 21: Studio is in public beta; no Carvera successor announced.)
+- [x] Current pricing and sales for the Carvera and D1S. (Dec 21, see table.)
+
+## Sources
+- [Makera Carvera](https://www.makera.com/products/carvera)
+- [MaxMake HiMill D1S](https://maxmake.com/products/himill-d1s)
+- [ToolDance X1](https://tooldance.ai/)
+- [InfiMaker K1](https://infimaker.com/pages/infimaker-k1)
+- [Makers101: ToolDance X1 Kickstarter](https://makers101.com/tooldance-x1-kickstarter/)
+- [Electronics-Lab: ToolDance X1](https://www.electronics-lab.com/news/industrial-desktop-cnc-tooldance-x1-offers-5-axis-machining-capability/)
+- [Makers101: desktop 5-axis Kickstarters compared](https://makers101.com/desktop-5-axis-cnc-kickstarter-k1-m5-wm-100/)
+- [Makera software](https://www.makera.com/software)
+- [Digital Engineering 24/7: InfiMaker K1](https://www.digitalengineering247.com/press/infimaker-launched-new-5-axis-cnc-bringing-factory-class-machine-to-the-desktop/)
