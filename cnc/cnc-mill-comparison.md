@@ -66,7 +66,8 @@ Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 202
 - No built-in dust collection like the Carvera; it needs a shop vac.
 
 **Makera A1S / A1S ATC** (added Dec 21; new launch, pre-order)
-- Prices (Dec 21, pre-order sale): A1S MQL Bundle $3,179 (reg. $3,819); A1S standalone $2,699; **A1S ATC** standalone $3,599; **A1S ATC MQL Bundle $4,079**; ATC Ultimate bundle $5,669.
+- **Configuration we'd buy: A1S ATC MQL Bundle, $4,079** (pre-order sale price, Dec 21).
+- Other variants (Dec 21, pre-order sale): A1S MQL Bundle $3,179 (reg. $3,819); A1S standalone $2,699; **A1S ATC** standalone $3,599; **A1S ATC MQL Bundle $4,079**; ATC Ultimate bundle $5,669.
 - **Pre-order only.** Shipping starts January 2027 from the factory, in order of payment. Sea transit is 45-70 days, and Chinese New Year can add up to 30 days. A January order may arrive anywhere from March to June.
 - 300 x 200 x 130 mm work area (ATC version: 300 x 150 x 130 with the tool rack fitted). 600 W, 24,000 RPM spindle, 3x the Carvera's power, so it's much better in aluminum.
 - ATC version: automatic 12-tool changer plus a wireless probe slot. Standard version: manual quick change.
@@ -80,7 +81,7 @@ Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 202
 Needs: mills wood, with soft metals as a bonus; order in January and have it in the building by late May; dedicated room; mostly beginner users, many of them occasional.
 
 1. **Makera Carvera, about $5,200.** Best fit. It's in stock and easy to learn (Makera CAM). The automatic tool changer and probe take the error-prone steps out of the way for occasional users. Enclosed, with built-in dust collection and a laser. Cuts wood and aluminum/brass.
-**Strong new contender: Makera A1S ATC (about $3,600; $4,079 with MQL).** It's cheaper than the Carvera, with 3x the spindle power and a 12-tool changer. The catch is that it's pre-order only and may not arrive before late May. Before ordering, get Makera to confirm in writing when a January order would arrive. Budget about $600 extra for its dust collector, plus a compressor if you get MQL.
+**Strong new contender: Makera A1S ATC MQL Bundle, $4,079.** It's cheaper than the Carvera, with 3x the spindle power and a 12-tool changer. The catch is that it's pre-order only and may not arrive before late May. Before ordering, get Makera to confirm in writing when a January order would arrive. Plan for about $600 extra for its dust collector, plus an air compressor and lubricant for the MQL.
 
 2. **Makera Carvera Air, about $2,200.** Lower-cost option. Same software, enclosed, cuts wood and soft metals. The tradeoffs are manual tool changes and a slightly smaller work area.
 3. **Next Wave Shark HD600 Pro, about $4,050** (instead of the HD520 Plus, which is being phased out). Only if a bigger wood work area and VCarve matter most. It's open frame, so it needs dust collection and an enclosure for chips. Light-duty in aluminum.
