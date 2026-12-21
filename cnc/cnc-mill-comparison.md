@@ -47,10 +47,16 @@ Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 202
 - Small parts in 5-axis mode, water coolant upkeep, very heavy, PCBs not listed.
 
 **Next Wave CNC Shark HD520 Plus** (added Dec 21)
-- A woodworking CNC router, not a desktop mill. Much bigger work area (25 x 50 in) for signs, furniture parts and full sheets.
-- Strengths: VCarve is one of the easiest CAM programs for beginners and has lots of tutorials; strong 2 HP spindle; 2-year warranty and US support; sold by Rockler.
-- Weaknesses for our criteria: open frame (dust, chips and noise go into the room), no auto tool changer, no PCB workflow, aluminum is possible but not its focus. Needs dust collection bought separately, and a large table.
-- Good choice only if the Makerspace mostly wants large wood projects. Weaker than the Carvera on PCBs and on being self-contained.
+- A gantry-style CNC router. It does mill (pockets, profiles, 3D carving with Cut3D) and is strong in wood. In aluminum and brass it is limited to light cuts, engraving and thin plate, because a gantry router is less rigid than a compact desktop mill.
+- **Being phased out:** Next Wave's site no longer lists the HD5 series (HD500/510/520) for sale. A "planned transition" page offers 15% off remaining HD5 stock "while inventory lasts" and says HD5 stays fully supported. The HD6 series replaces it.
+- Open frame, no enclosure; needs separate dust collection and a large bench (36 x 63 in footprint).
+
+**Next Wave CNC Shark HD600 Pro** (added Dec 21; HD6 replacement, better fit than the HD520 for us)
+- $4,050 sale on Next Wave's site (reg. $4,500; also $4,500 at Woodcraft). Made in USA; dealers say it ships from the factory in about 5 business days.
+- 13 x 25.75 x 7 in travel on a 16 x 36 in table: smaller footprint than the HD520, which suits a desktop/room setup.
+- 3 HP water-cooled spindle (Plus version: 2 HP air-cooled, $3,330 sale). New gantry, upgraded lead screws, up to 600 IPM.
+- Includes VCarve Desktop with Cut3D and Virtual Zero Unlimited. Lists wood, soft metals and plastics.
+- Still open frame: no enclosure, no built-in dust collection, manual tool changes, no PCB workflow.
 
 **Makera Carvera Air** (added Dec 21 as a lower-cost alternative; not in the table yet)
 - $2,199 Christmas sale (reg. $2,699), plus a free $149 bit set. In stock.
@@ -77,7 +83,7 @@ Needs: mills wood, with soft metals as a bonus; order in January and have it in 
 **Strong new contender: Makera A1S ATC (about $3,600; $4,079 with MQL).** It's cheaper than the Carvera, with 3x the spindle power and a 12-tool changer. The catch is that it's pre-order only and may not arrive before late May. Before ordering, get Makera to confirm in writing when a January order would arrive. Budget about $600 extra for its dust collector, plus a compressor if you get MQL.
 
 2. **Makera Carvera Air, about $2,200.** Lower-cost option. Same software, enclosed, cuts wood and soft metals. The tradeoffs are manual tool changes and a slightly smaller work area.
-3. **Next Wave Shark HD520 Plus, about $4,675.** Only if big wood projects (signs, furniture, full sheets) matter most. It's open frame, so it needs dust collection, an enclosure for chips and a large bench. Soft metals aren't its strength.
+3. **Next Wave Shark HD600 Pro, about $4,050** (instead of the HD520 Plus, which is being phased out). Only if a bigger wood work area and VCarve matter most. It's open frame, so it needs dust collection and an enclosure for chips. Light-duty in aluminum.
 
 Ruled out:
 - **ToolDance X1 and InfiMaker K1:** Kickstarter only, with no reliable delivery before May and no owner track record. Built for hard metals with coolant.
@@ -102,6 +108,8 @@ Ruled out:
 - [Makers101: desktop 5-axis Kickstarters compared](https://makers101.com/desktop-5-axis-cnc-kickstarter-k1-m5-wm-100/)
 - [Rockler: Next Wave CNC Shark HD520 Plus](https://rockler.com/next-wave-cnc-shark-hd520-plus)
 - [Next Wave CNC: Shark HD520 Plus](https://nextwavecnc.com/product/shark-hd520-plus/)
+- [Next Wave: HD5 transition](https://nextwavecnc.com/hd5info26)
+- [Woodcraft: Shark HD600 Pro](https://www.woodcraft.com/products/next-wave-shark-hd600-pro-cnc-machine)
 - [Makera Carvera Air](https://www.makera.com/products/carvera-air)
 - [Makera A1S](https://www.makera.com/products/makera-a1s-desktop-cnc)
 - [Makera software](https://www.makera.com/software)
