@@ -52,10 +52,23 @@ Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 202
 - Weaknesses for our criteria: open frame (dust, chips and noise go into the room), no auto tool changer, no PCB workflow, aluminum is possible but not its focus. Needs dust collection bought separately, and a large table.
 - Good choice only if the Makerspace mostly wants large wood projects. Weaker than the Carvera on PCBs and on being self-contained.
 
-## Current recommendation
-- **First choice: Makera Carvera.**
-- **Budget option: HiMill D1S plus its 3D probe.** Plan to teach a simple CAM workflow (Carveco or Fusion 360 2D toolpaths).
-- **Even with no deadline:** the Carvera is still likely the best fit. Kickstarter machines will be at retail price after the campaigns (X1 MSRP $5,999), are built for hard metals, and have no owner track record yet. Kickstarter pledges are also often hard to pay with organization funds.
+**Makera Carvera Air** (added Dec 21 as a lower-cost alternative; not in the table yet)
+- $2,199 Christmas sale (reg. $2,699), plus a free $149 bit set. In stock.
+- 300 x 200 x 130 mm work area, 200 W / 13,000 RPM spindle, fully enclosed. Mills wood, aluminum, brass and copper.
+- Same Makera CAM software as the Carvera. Auto probing and leveling and double-sided PCBs are supported (the wired probe is sold separately). Optional 5 W laser.
+- Quick tool changer (about 10 seconds by hand), not automatic. An ATC upgrade kit is "in preparation".
+- No built-in dust collection like the Carvera; it needs a shop vac.
+
+## Current recommendation (Dec 21)
+Needs: mills wood, with soft metals as a bonus; order in January and have it in the building by late May; dedicated room; mostly beginner users, many of them occasional.
+
+1. **Makera Carvera, about $5,200.** Best fit. It's in stock and easy to learn (Makera CAM). The automatic tool changer and probe take the error-prone steps out of the way for occasional users. Enclosed, with built-in dust collection and a laser. Cuts wood and aluminum/brass.
+2. **Makera Carvera Air, about $2,200.** Lower-cost option. Same software, enclosed, cuts wood and soft metals. The tradeoffs are manual tool changes and a slightly smaller work area.
+3. **Next Wave Shark HD520 Plus, about $4,675.** Only if big wood projects (signs, furniture, full sheets) matter most. It's open frame, so it needs dust collection, an enclosure for chips and a large bench. Soft metals aren't its strength.
+
+Ruled out:
+- **ToolDance X1 and InfiMaker K1:** Kickstarter only, with no reliable delivery before May and no owner track record. Built for hard metals with coolant.
+- **MaxMake HiMill D1S:** Cheapest, but it has no CAM software of its own yet, so beginners would need to learn Fusion 360. It also has manual tool changes and only 80 mm of Z.
 
 ## Open questions to recheck
 - [ ] Have the X1 and K1 shipped to backers? (Dec 21: neither has, as far as public sources show.)
@@ -76,5 +89,6 @@ Prices and status refreshed: December 21, 2026 (first snapshot: November 13, 202
 - [Makers101: desktop 5-axis Kickstarters compared](https://makers101.com/desktop-5-axis-cnc-kickstarter-k1-m5-wm-100/)
 - [Rockler: Next Wave CNC Shark HD520 Plus](https://rockler.com/next-wave-cnc-shark-hd520-plus)
 - [Next Wave CNC: Shark HD520 Plus](https://nextwavecnc.com/product/shark-hd520-plus/)
+- [Makera Carvera Air](https://www.makera.com/products/carvera-air)
 - [Makera software](https://www.makera.com/software)
 - [Digital Engineering 24/7: InfiMaker K1](https://www.digitalengineering247.com/press/infimaker-launched-new-5-axis-cnc-bringing-factory-class-machine-to-the-desktop/)
